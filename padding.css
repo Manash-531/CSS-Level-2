@@ -1,0 +1,30 @@
+#One {
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+    border: 2px solid brown;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-bottom: 25px;
+    padding-top: 25px;
+}
+
+
+#Two {
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+    border: 2px solid brown;
+    padding: 50px;                  /* For all */
+}
+
+
+#Three {
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+    border: 2px solid brown;
+    padding: 5px 15px 25px 35px;     /* Top>RIght>Bottom>Left */
+}
