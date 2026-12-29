@@ -1,0 +1,31 @@
+.TypeA div {   
+    display: inline;
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+    padding: 25px;
+}
+
+
+.TypeB div {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+    padding: 25px;
+}
+
+
+#One {
+    background-color: greenyellow;
+}
+
+
+#Two {
+    background-color: cyan;
+}
+
+
+#Three {
+    background-color: tan;
+}
