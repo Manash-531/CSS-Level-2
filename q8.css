@@ -19,10 +19,16 @@ button {
 #Logo {
     color: #f08804;
     font-size: 25px;
+    padding: 2%;
 }
 
 
 a {
     margin-right: 200px;
     text-decoration: none;
+}
+
+
+input {
+    color: black;
 }
