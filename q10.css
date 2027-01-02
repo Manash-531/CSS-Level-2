@@ -1,0 +1,54 @@
+* {
+    padding: 0;
+    margin: 0;
+    color: white;
+}
+
+
+#Navbar {
+    height: 60px;
+    background-color: #0f1111;
+}
+
+
+button {
+    background-color: #f08804;
+}
+
+
+#Logo {
+    color: #f08804;
+    font-size: 25px;
+    padding: 2%;
+}
+
+
+a {
+    margin-right: 200px;
+    text-decoration: none;
+}
+
+
+input {
+    color: black;
+}
+
+#Content {
+    height: 855px;
+}
+
+
+.ContentBox {
+    height: 280px;
+    width: 280px;
+    border: 2px solid black;
+    display: inline-block;
+    color: #157A7A;
+    text-align: center;
+}
+
+
+footer {
+    background-color: rgb(35, 47, 62);
+    text-align: center;
+}
