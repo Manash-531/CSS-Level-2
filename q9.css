@@ -35,11 +35,12 @@ input {
 
 
 .ContentBox {
-    height: 280px;
-    width: 280px;
+    height: 285px;
+    width: 285px;
 }
 
 
 footer {
     background-color: rgb(35, 47, 62);
+    text-align: center;
 }
